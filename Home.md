@@ -13,6 +13,7 @@
       数值运算的操作符 ：等于(==/EQUAL), 大于(>/GREATER)， 小于（</LESS）,不等于(!=/NOT_EQUAL),大于等于（>=/GREATER_EQUAL）,小于等于（<=/LESS_EQUAL）；
 
       字符串运算的操作符： 包含（INCLUDE/CONTAINS），不包含（NOT_INCLUDE/NOT CONTAINS），包含于（INCLUDED_BY/MEMBEROF），不包含于（NOT_INCLUDED_BY/NOT MEMBEROF），字符串相等（STRING_EQUAL），字符串不等（NOTSTRING_EQUAL），不区分大小写的字符串等于（EQUAL_IGNORE_CASE），不区分大小写的字符串不等（NOT_EQUAL_IGNORE_CASE），匹配（MATCH/MATCHES），不匹配（UNMATCH/NOT MATCHES）。
+![](https://github.com/Hale-Lee/RuleEngine/blob/dev/reference/table-2.png)
 
 运算操作有2个字段构成，comparisonCode和comparisonValue，comparisonCode是额外定义的值，从01-20都是保留字段，comparisonValue是上述括号中的关键字（==，>等）。我们也可以通过继承AbstractComparisonOperator类来扩展运算操作符，添加属于自己的运算操作符。同样，需要调用register函数登记到框架中去。
 
