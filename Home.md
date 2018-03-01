@@ -18,5 +18,7 @@
 运算操作有2个字段构成，comparisonCode和comparisonValue，comparisonCode是额外定义的值，从01-20都是保留字段，comparisonValue是上述括号中的关键字（==，>等）。我们也可以通过继承AbstractComparisonOperator类来扩展运算操作符，添加属于自己的运算操作符。同样，需要调用register函数登记到框架中去。
 
    在程序实现中，参考了Drools的框架的实现方法，因此干脆就做了一个Drools文件导入的模块，可以直接用Drools的drl文件了。为了做到灵活配置规则文件，除了drl文件外，也可以通过xml文件，和数据库表定义规则。
+具体规则文件的定义和说明可以参考：
+![](https://github.com/Hale-Lee/RuleEngine/blob/dev/reference/table-1.png)
 
 希望大家能够喜欢这个框架，也可以通过我的微信号联系我： kiwa-tech
