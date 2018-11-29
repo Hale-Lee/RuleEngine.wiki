@@ -1,2 +1,2 @@
 微信号：kiwa-tech
-讨论群：![](https://github.com/Hale-Lee/RuleEngine/blob/dev/reference/123.png)
+讨论群：![](https://github.com/Hale-Lee/RuleEngine/blob/dev/reference/123.jpg)
