@@ -1,4 +1,2 @@
-微信号：kiwa-tech
-讨论群：![](https://github.com/Hale-Lee/RuleEngine/blob/dev/src/main/resources/123.jpg)
-
-[微信群](https://github.com/Hale-Lee/RuleEngine/blob/dev/src/main/resources/123.jpg)
+微信号：tianyaguoke2000
+讨论群：加我微信，注明规则引擎
