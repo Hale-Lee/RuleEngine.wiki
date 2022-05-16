@@ -21,4 +21,4 @@
 具体规则文件的定义和说明可以参考：
 ![](https://github.com/Hale-Lee/RuleEngine/blob/dev/reference/table-1.png)
 
-希望大家能够喜欢这个框架，也可以通过我的微信号联系我： tianyaguoke2000
+希望大家能够喜欢这个框架，也可以通过我的微信号联系我： woyishixinghren
